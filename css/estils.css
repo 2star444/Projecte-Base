@@ -86,7 +86,9 @@ a {
   color: var(--tinta);
   font-family: Arial, sans-serif;
   font-size: 13px;
-  padding: 4px 0;
+  padding: 6px 16px;
+  margin: 0;
+  text-align: center;
 }
 
 /* contingut */
@@ -362,6 +364,18 @@ footer {
   font-size: 0.8rem;
   color: #5c6468;
   margin-top: 40px;
+  text-align: center;
+}
+footer p {
+  margin: 0 0 8px;
+}
+footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
 }
 
 /* A1 · Enllaços del menú més grans i pàgina actual */
